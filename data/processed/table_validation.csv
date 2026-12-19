@@ -1,0 +1,379 @@
+league,season,team_id,official_points,official_played,computed_points,computed_played,points_diff,season_complete,likely_reason,team
+bl1,2021,95,38,34,0.0,0.0,-38.0,False,Matches missing or not finished in our data,Augsburg
+bl1,2021,40,77,34,0.0,0.0,-77.0,False,Matches missing or not finished in our data,Bayern
+bl1,2021,83,28,34,0.0,0.0,-28.0,False,Matches missing or not finished in our data,Bielefeld
+bl1,2021,129,42,34,0.0,0.0,-42.0,False,Matches missing or not finished in our data,Bochum
+bl1,2021,7,69,34,0.0,0.0,-69.0,False,Matches missing or not finished in our data,Dortmund
+bl1,2021,91,42,34,0.0,0.0,-42.0,False,Matches missing or not finished in our data,Frankfurt
+bl1,2021,112,55,34,0.0,0.0,-55.0,False,Matches missing or not finished in our data,Freiburg
+bl1,2021,115,18,34,0.0,0.0,-18.0,False,Matches missing or not finished in our data,Fürth
+bl1,2021,87,45,34,0.0,0.0,-45.0,False,Matches missing or not finished in our data,Gladbach
+bl1,2021,54,33,34,0.0,0.0,-33.0,False,Matches missing or not finished in our data,Hertha
+bl1,2021,175,46,34,0.0,0.0,-46.0,False,Matches missing or not finished in our data,Hoffenheim
+bl1,2021,65,52,34,0.0,0.0,-52.0,False,Matches missing or not finished in our data,Köln
+bl1,2021,1635,58,34,0.0,0.0,-58.0,False,Matches missing or not finished in our data,Leipzig
+bl1,2021,6,64,34,0.0,0.0,-64.0,False,Matches missing or not finished in our data,Leverkusen
+bl1,2021,81,46,34,0.0,0.0,-46.0,False,Matches missing or not finished in our data,Mainz
+bl1,2021,16,33,34,0.0,0.0,-33.0,False,Matches missing or not finished in our data,Stuttgart
+bl1,2021,80,57,34,0.0,0.0,-57.0,False,Matches missing or not finished in our data,Union Berlin
+bl1,2021,131,42,34,0.0,0.0,-42.0,False,Matches missing or not finished in our data,Wolfsburg
+bl1,2022,95,34,34,34.0,34.0,0.0,True,,Augsburg
+bl1,2022,40,71,34,71.0,34.0,0.0,True,,Bayern
+bl1,2022,129,35,34,35.0,34.0,0.0,True,,Bochum
+bl1,2022,134,36,34,36.0,34.0,0.0,True,,Bremen
+bl1,2022,7,71,34,71.0,34.0,0.0,True,,Dortmund
+bl1,2022,91,50,34,50.0,34.0,0.0,True,,Frankfurt
+bl1,2022,112,59,34,59.0,34.0,0.0,True,,Freiburg
+bl1,2022,87,43,34,43.0,34.0,0.0,True,,Gladbach
+bl1,2022,54,29,34,29.0,34.0,0.0,True,,Hertha
+bl1,2022,175,36,34,36.0,34.0,0.0,True,,Hoffenheim
+bl1,2022,65,42,34,42.0,34.0,0.0,True,,Köln
+bl1,2022,1635,66,34,66.0,34.0,0.0,True,,Leipzig
+bl1,2022,6,50,34,50.0,34.0,0.0,True,,Leverkusen
+bl1,2022,81,46,34,46.0,34.0,0.0,True,,Mainz
+bl1,2022,9,31,34,31.0,34.0,0.0,True,,S04
+bl1,2022,16,33,34,33.0,34.0,0.0,True,,Stuttgart
+bl1,2022,80,62,34,62.0,34.0,0.0,True,,Union Berlin
+bl1,2022,131,49,34,49.0,34.0,0.0,True,,Wolfsburg
+bl1,2023,95,39,34,39.0,34.0,0.0,True,,Augsburg
+bl1,2023,40,72,34,72.0,34.0,0.0,True,,Bayern
+bl1,2023,129,33,34,33.0,34.0,0.0,True,,Bochum
+bl1,2023,134,42,34,42.0,34.0,0.0,True,,Bremen
+bl1,2023,118,17,34,17.0,34.0,0.0,True,,Darmstadt
+bl1,2023,7,63,34,63.0,34.0,0.0,True,,Dortmund
+bl1,2023,91,47,34,47.0,34.0,0.0,True,,Frankfurt
+bl1,2023,112,42,34,42.0,34.0,0.0,True,,Freiburg
+bl1,2023,87,34,34,34.0,34.0,0.0,True,,Gladbach
+bl1,2023,199,42,34,42.0,34.0,0.0,True,,Heidenheim
+bl1,2023,175,46,34,46.0,34.0,0.0,True,,Hoffenheim
+bl1,2023,65,27,34,27.0,34.0,0.0,True,,Köln
+bl1,2023,1635,65,34,65.0,34.0,0.0,True,,Leipzig
+bl1,2023,6,90,34,90.0,34.0,0.0,True,,Leverkusen
+bl1,2023,81,35,34,35.0,34.0,0.0,True,,Mainz
+bl1,2023,16,73,34,73.0,34.0,0.0,True,,Stuttgart
+bl1,2023,80,33,34,33.0,34.0,0.0,True,,Union Berlin
+bl1,2023,131,37,34,37.0,34.0,0.0,True,,Wolfsburg
+bl1,2024,95,43,34,43.0,34.0,0.0,True,,Augsburg
+bl1,2024,40,82,34,82.0,34.0,0.0,True,,Bayern
+bl1,2024,129,25,34,25.0,34.0,0.0,True,,Bochum
+bl1,2024,134,51,34,51.0,34.0,0.0,True,,Bremen
+bl1,2024,7,57,34,57.0,34.0,0.0,True,,Dortmund
+bl1,2024,91,60,34,60.0,34.0,0.0,True,,Frankfurt
+bl1,2024,112,55,34,55.0,34.0,0.0,True,,Freiburg
+bl1,2024,87,45,34,45.0,34.0,0.0,True,,Gladbach
+bl1,2024,199,29,34,29.0,34.0,0.0,True,,Heidenheim
+bl1,2024,175,32,34,32.0,34.0,0.0,True,,Hoffenheim
+bl1,2024,104,25,34,25.0,34.0,0.0,True,,Kiel
+bl1,2024,1635,51,34,51.0,34.0,0.0,True,,Leipzig
+bl1,2024,6,69,34,69.0,34.0,0.0,True,,Leverkusen
+bl1,2024,81,52,34,52.0,34.0,0.0,True,,Mainz
+bl1,2024,98,32,34,32.0,34.0,0.0,True,,St. Pauli
+bl1,2024,16,50,34,50.0,34.0,0.0,True,,Stuttgart
+bl1,2024,80,40,34,40.0,34.0,0.0,True,,Union Berlin
+bl1,2024,131,43,34,43.0,34.0,0.0,True,,Wolfsburg
+bl1,2025,95,43,34,43.0,34.0,0.0,True,,Augsburg
+bl1,2025,40,89,34,89.0,34.0,0.0,True,,Bayern
+bl1,2025,134,32,34,32.0,34.0,0.0,True,,Bremen
+bl1,2025,7,73,34,73.0,34.0,0.0,True,,Dortmund
+bl1,2025,91,44,34,44.0,34.0,0.0,True,,Frankfurt
+bl1,2025,112,47,34,47.0,34.0,0.0,True,,Freiburg
+bl1,2025,87,38,34,38.0,34.0,0.0,True,,Gladbach
+bl1,2025,100,38,34,38.0,34.0,0.0,True,,HSV
+bl1,2025,199,26,34,26.0,34.0,0.0,True,,Heidenheim
+bl1,2025,175,61,34,61.0,34.0,0.0,True,,Hoffenheim
+bl1,2025,65,32,34,32.0,34.0,0.0,True,,Köln
+bl1,2025,1635,65,34,65.0,34.0,0.0,True,,Leipzig
+bl1,2025,6,59,34,59.0,34.0,0.0,True,,Leverkusen
+bl1,2025,81,40,34,40.0,34.0,0.0,True,,Mainz
+bl1,2025,98,26,34,26.0,34.0,0.0,True,,St. Pauli
+bl1,2025,16,62,34,62.0,34.0,0.0,True,,Stuttgart
+bl1,2025,80,39,34,39.0,34.0,0.0,True,,Union Berlin
+bl1,2025,131,29,34,29.0,34.0,0.0,True,,Wolfsburg
+bl2,2010,125,0,0,0.0,0.0,0.0,False,,1860 München
+bl2,2010,23,0,0,0.0,0.0,0.0,False,,Aachen
+bl2,2010,66,0,0,0.0,0.0,0.0,False,,Aue
+bl2,2010,95,0,0,0.0,0.0,0.0,False,,Augsburg
+bl2,2010,83,0,0,0.0,0.0,0.0,False,,Bielefeld
+bl2,2010,129,0,0,0.0,0.0,0.0,False,,Bochum
+bl2,2010,93,0,0,0.0,0.0,0.0,False,,Cottbus
+bl2,2010,107,0,0,0.0,0.0,0.0,False,,Duisburg
+bl2,2010,185,0,0,0.0,0.0,0.0,False,,Düsseldorf
+bl2,2010,172,0,0,0.0,0.0,0.0,False,,FSV Frankfurt
+bl2,2010,115,0,0,0.0,0.0,0.0,False,,Fürth
+bl2,2010,54,0,0,0.0,0.0,0.0,False,,Hertha
+bl2,2010,171,0,0,0.0,0.0,0.0,False,,Ingolstadt
+bl2,2010,105,0,0,0.0,0.0,0.0,False,,Karlsruhe
+bl2,2010,173,0,0,0.0,0.0,0.0,False,,Oberhausen
+bl2,2010,36,0,0,0.0,0.0,0.0,False,,Osnabrück
+bl2,2010,31,0,0,0.0,0.0,0.0,False,,Paderborn
+bl2,2010,80,0,0,0.0,0.0,0.0,False,,Union Berlin
+bl2,2011,125,57,34,57.0,34.0,0.0,True,,1860 München
+bl2,2011,23,31,34,31.0,34.0,0.0,True,,Aachen
+bl2,2011,66,35,34,35.0,34.0,0.0,True,,Aue
+bl2,2011,129,37,34,37.0,34.0,0.0,True,,Bochum
+bl2,2011,74,45,34,45.0,34.0,0.0,True,,Braunschweig
+bl2,2011,93,35,34,35.0,34.0,0.0,True,,Cottbus
+bl2,2011,177,45,34,45.0,34.0,0.0,True,,Dresden
+bl2,2011,107,39,34,39.0,34.0,0.0,True,,Duisburg
+bl2,2011,185,62,34,62.0,34.0,0.0,True,,Düsseldorf
+bl2,2011,172,35,34,35.0,34.0,0.0,True,,FSV Frankfurt
+bl2,2011,91,68,34,68.0,34.0,0.0,True,,Frankfurt
+bl2,2011,115,70,34,70.0,34.0,0.0,True,,Fürth
+bl2,2011,171,37,34,37.0,34.0,0.0,True,,Ingolstadt
+bl2,2011,105,33,34,33.0,34.0,0.0,True,,Karlsruhe
+bl2,2011,31,61,34,61.0,34.0,0.0,True,,Paderborn
+bl2,2011,102,27,34,27.0,34.0,0.0,True,,Rostock
+bl2,2011,98,62,34,62.0,34.0,0.0,True,,St. Pauli
+bl2,2011,80,48,34,48.0,34.0,0.0,True,,Union Berlin
+bl2,2012,125,49,34,49.0,34.0,0.0,True,,1860 München
+bl2,2012,183,46,34,46.0,34.0,0.0,True,,Aalen
+bl2,2012,129,38,34,38.0,34.0,0.0,True,,Bochum
+bl2,2012,74,67,34,67.0,34.0,0.0,True,,Braunschweig
+bl2,2012,93,48,34,48.0,34.0,0.0,True,,Cottbus
+bl2,2012,177,37,34,37.0,34.0,0.0,True,,Dresden
+bl2,2012,107,43,34,43.0,34.0,0.0,True,,Duisburg
+bl2,2012,1067,37,34,37.0,34.0,0.0,True,,FC Erzgebirge Aue
+bl2,2012,172,54,34,54.0,34.0,0.0,True,,FSV Frankfurt
+bl2,2012,54,76,34,76.0,34.0,0.0,True,,Hertha
+bl2,2012,171,42,34,42.0,34.0,0.0,True,,Ingolstadt
+bl2,2012,76,58,34,58.0,34.0,0.0,True,,Kaiserslautern
+bl2,2012,65,54,34,54.0,34.0,0.0,True,,Köln
+bl2,2012,31,42,34,42.0,34.0,0.0,True,,Paderborn
+bl2,2012,181,19,34,19.0,34.0,0.0,True,,Regensburg
+bl2,2012,119,26,34,26.0,34.0,0.0,True,,Sandhausen
+bl2,2012,98,43,34,43.0,34.0,0.0,True,,St. Pauli
+bl2,2012,80,49,34,49.0,34.0,0.0,True,,Union Berlin
+bl2,2013,125,48,34,48.0,34.0,0.0,True,,1860 München
+bl2,2013,183,44,34,44.0,34.0,0.0,True,,Aalen
+bl2,2013,83,35,34,35.0,34.0,0.0,True,,Bielefeld
+bl2,2013,129,40,34,40.0,34.0,0.0,True,,Bochum
+bl2,2013,93,25,34,25.0,34.0,0.0,True,,Cottbus
+bl2,2013,177,32,34,32.0,34.0,0.0,True,,Dresden
+bl2,2013,185,50,34,50.0,34.0,0.0,True,,Düsseldorf
+bl2,2013,1067,41,34,41.0,34.0,0.0,True,,FC Erzgebirge Aue
+bl2,2013,172,41,34,41.0,34.0,0.0,True,,FSV Frankfurt
+bl2,2013,115,60,34,60.0,34.0,0.0,True,,Fürth
+bl2,2013,171,44,34,44.0,34.0,0.0,True,,Ingolstadt
+bl2,2013,76,54,34,54.0,34.0,0.0,True,,Kaiserslautern
+bl2,2013,105,50,34,50.0,34.0,0.0,True,,Karlsruhe
+bl2,2013,65,68,34,68.0,34.0,0.0,True,,Köln
+bl2,2013,31,62,34,62.0,34.0,0.0,True,,Paderborn
+bl2,2013,119,44,34,44.0,34.0,0.0,True,,Sandhausen
+bl2,2013,98,48,34,48.0,34.0,0.0,True,,St. Pauli
+bl2,2013,80,44,34,44.0,34.0,0.0,True,,Union Berlin
+bl2,2014,125,36,34,36.0,34.0,0.0,True,,1860 München
+bl2,2014,183,33,34,33.0,34.0,0.0,True,,Aalen
+bl2,2014,66,36,34,36.0,34.0,0.0,True,,Aue
+bl2,2014,129,42,34,42.0,34.0,0.0,True,,Bochum
+bl2,2014,74,50,34,50.0,34.0,0.0,True,,Braunschweig
+bl2,2014,118,59,34,59.0,34.0,0.0,True,,Darmstadt
+bl2,2014,185,44,34,44.0,34.0,0.0,True,,Düsseldorf
+bl2,2014,172,39,34,39.0,34.0,0.0,True,,FSV Frankfurt
+bl2,2014,115,37,34,37.0,34.0,0.0,True,,Fürth
+bl2,2014,199,46,34,46.0,34.0,0.0,True,,Heidenheim
+bl2,2014,171,64,34,64.0,34.0,0.0,True,,Ingolstadt
+bl2,2014,76,56,34,56.0,34.0,0.0,True,,Kaiserslautern
+bl2,2014,105,58,34,58.0,34.0,0.0,True,,Karlsruhe
+bl2,2014,1635,50,34,50.0,34.0,0.0,True,,Leipzig
+bl2,2014,79,45,34,45.0,34.0,0.0,True,,Nürnberg
+bl2,2014,119,42,34,42.0,34.0,0.0,True,,Sandhausen
+bl2,2014,98,37,34,37.0,34.0,0.0,True,,St. Pauli
+bl2,2014,80,47,34,47.0,34.0,0.0,True,,Union Berlin
+bl2,2015,125,34,34,34.0,34.0,0.0,True,,1860 München
+bl2,2015,83,42,34,42.0,34.0,0.0,True,,Bielefeld
+bl2,2015,129,51,34,51.0,34.0,0.0,True,,Bochum
+bl2,2015,74,46,34,46.0,34.0,0.0,True,,Braunschweig
+bl2,2015,107,32,34,32.0,34.0,0.0,True,,Duisburg
+bl2,2015,185,35,34,35.0,34.0,0.0,True,,Düsseldorf
+bl2,2015,172,32,34,32.0,34.0,0.0,True,,FSV Frankfurt
+bl2,2015,112,72,34,72.0,34.0,0.0,True,,Freiburg
+bl2,2015,115,46,34,46.0,34.0,0.0,True,,Fürth
+bl2,2015,199,45,34,45.0,34.0,0.0,True,,Heidenheim
+bl2,2015,76,45,34,45.0,34.0,0.0,True,,Kaiserslautern
+bl2,2015,105,47,34,47.0,34.0,0.0,True,,Karlsruhe
+bl2,2015,1635,67,34,67.0,34.0,0.0,True,,Leipzig
+bl2,2015,79,65,34,65.0,34.0,0.0,True,,Nürnberg
+bl2,2015,31,28,34,28.0,34.0,0.0,True,,Paderborn
+bl2,2015,119,43,34,43.0,34.0,0.0,True,,Sandhausen
+bl2,2015,98,53,34,53.0,34.0,0.0,True,,St. Pauli
+bl2,2015,80,49,34,49.0,34.0,0.0,True,,Union Berlin
+bl2,2016,125,36,34,36.0,34.0,0.0,True,,1860 München
+bl2,2016,66,39,34,39.0,34.0,0.0,True,,Aue
+bl2,2016,83,37,34,37.0,34.0,0.0,True,,Bielefeld
+bl2,2016,129,44,34,44.0,34.0,0.0,True,,Bochum
+bl2,2016,74,66,34,66.0,34.0,0.0,True,,Braunschweig
+bl2,2016,177,50,34,50.0,34.0,0.0,True,,Dresden
+bl2,2016,185,42,34,42.0,34.0,0.0,True,,Düsseldorf
+bl2,2016,115,45,34,45.0,34.0,0.0,True,,Fürth
+bl2,2016,55,67,34,67.0,34.0,0.0,True,,Hannover
+bl2,2016,199,46,34,46.0,34.0,0.0,True,,Heidenheim
+bl2,2016,76,41,34,41.0,34.0,0.0,True,,Kaiserslautern
+bl2,2016,105,25,34,25.0,34.0,0.0,True,,Karlsruhe
+bl2,2016,79,42,34,42.0,34.0,0.0,True,,Nürnberg
+bl2,2016,119,42,34,42.0,34.0,0.0,True,,Sandhausen
+bl2,2016,98,45,34,45.0,34.0,0.0,True,,St. Pauli
+bl2,2016,16,69,34,69.0,34.0,0.0,True,,Stuttgart
+bl2,2016,80,60,34,60.0,34.0,0.0,True,,Union Berlin
+bl2,2016,398,34,34,34.0,34.0,0.0,True,,Würzburg
+bl2,2017,66,40,34,40.0,34.0,0.0,True,,Aue
+bl2,2017,83,48,34,48.0,34.0,0.0,True,,Bielefeld
+bl2,2017,129,48,34,48.0,34.0,0.0,True,,Bochum
+bl2,2017,74,39,34,39.0,34.0,0.0,True,,Braunschweig
+bl2,2017,118,43,34,43.0,34.0,0.0,True,,Darmstadt
+bl2,2017,177,41,34,41.0,34.0,0.0,True,,Dresden
+bl2,2017,107,48,34,48.0,34.0,0.0,True,,Duisburg
+bl2,2017,185,63,34,63.0,34.0,0.0,True,,Düsseldorf
+bl2,2017,115,40,34,40.0,34.0,0.0,True,,Fürth
+bl2,2017,199,42,34,42.0,34.0,0.0,True,,Heidenheim
+bl2,2017,171,45,34,45.0,34.0,0.0,True,,Ingolstadt
+bl2,2017,76,35,34,35.0,34.0,0.0,True,,Kaiserslautern
+bl2,2017,104,56,34,56.0,34.0,0.0,True,,Kiel
+bl2,2017,79,60,34,60.0,34.0,0.0,True,,Nürnberg
+bl2,2017,181,48,34,48.0,34.0,0.0,True,,Regensburg
+bl2,2017,119,43,34,43.0,34.0,0.0,True,,Sandhausen
+bl2,2017,98,43,34,43.0,34.0,0.0,True,,St. Pauli
+bl2,2017,80,47,34,47.0,34.0,0.0,True,,Union Berlin
+bl2,2018,66,40,34,40.0,34.0,0.0,True,,Aue
+bl2,2018,83,49,34,49.0,34.0,0.0,True,,Bielefeld
+bl2,2018,129,44,34,44.0,34.0,0.0,True,,Bochum
+bl2,2018,118,46,34,46.0,34.0,0.0,True,,Darmstadt
+bl2,2018,177,42,34,42.0,34.0,0.0,True,,Dresden
+bl2,2018,107,28,34,28.0,34.0,0.0,True,,Duisburg
+bl2,2018,115,42,34,42.0,34.0,0.0,True,,Fürth
+bl2,2018,100,56,34,56.0,34.0,0.0,True,,HSV
+bl2,2018,199,55,34,55.0,34.0,0.0,True,,Heidenheim
+bl2,2018,171,35,34,35.0,34.0,0.0,True,,Ingolstadt
+bl2,2018,104,49,34,49.0,34.0,0.0,True,,Kiel
+bl2,2018,65,63,34,63.0,34.0,0.0,True,,Köln
+bl2,2018,78,31,34,31.0,34.0,0.0,True,,Magdeburg
+bl2,2018,31,57,34,57.0,34.0,0.0,True,,Paderborn
+bl2,2018,181,49,34,49.0,34.0,0.0,True,,Regensburg
+bl2,2018,119,38,34,38.0,34.0,0.0,True,,Sandhausen
+bl2,2018,98,49,34,49.0,34.0,0.0,True,,St. Pauli
+bl2,2018,80,57,34,57.0,34.0,0.0,True,,Union Berlin
+bl2,2019,66,47,34,47.0,34.0,0.0,True,,Aue
+bl2,2019,83,68,34,68.0,34.0,0.0,True,,Bielefeld
+bl2,2019,129,46,34,46.0,34.0,0.0,True,,Bochum
+bl2,2019,118,52,34,52.0,34.0,0.0,True,,Darmstadt
+bl2,2019,177,32,34,32.0,34.0,0.0,True,,Dresden
+bl2,2019,115,44,34,44.0,34.0,0.0,True,,Fürth
+bl2,2019,100,54,34,54.0,34.0,0.0,True,,HSV
+bl2,2019,55,48,34,48.0,34.0,0.0,True,,Hannover
+bl2,2019,199,55,34,55.0,34.0,0.0,True,,Heidenheim
+bl2,2019,105,37,34,37.0,34.0,0.0,True,,Karlsruhe
+bl2,2019,104,43,34,43.0,34.0,0.0,True,,Kiel
+bl2,2019,79,37,34,37.0,34.0,0.0,True,,Nürnberg
+bl2,2019,36,40,34,40.0,34.0,0.0,True,,Osnabrück
+bl2,2019,181,43,34,43.0,34.0,0.0,True,,Regensburg
+bl2,2019,119,43,34,43.0,34.0,0.0,True,,Sandhausen
+bl2,2019,98,39,34,39.0,34.0,0.0,True,,St. Pauli
+bl2,2019,16,58,34,58.0,34.0,0.0,True,,Stuttgart
+bl2,2019,174,34,34,34.0,34.0,0.0,True,,Wiesbaden
+bl2,2020,66,44,34,44.0,34.0,0.0,True,,Aue
+bl2,2020,129,67,34,67.0,34.0,0.0,True,,Bochum
+bl2,2020,74,31,34,31.0,34.0,0.0,True,,Braunschweig
+bl2,2020,118,51,34,51.0,34.0,0.0,True,,Darmstadt
+bl2,2020,185,56,34,56.0,34.0,0.0,True,,Düsseldorf
+bl2,2020,115,64,34,64.0,34.0,0.0,True,,Fürth
+bl2,2020,100,58,34,58.0,34.0,0.0,True,,HSV
+bl2,2020,55,42,34,42.0,34.0,0.0,True,,Hannover
+bl2,2020,199,51,34,51.0,34.0,0.0,True,,Heidenheim
+bl2,2020,105,52,34,52.0,34.0,0.0,True,,Karlsruhe
+bl2,2020,104,62,34,62.0,34.0,0.0,True,,Kiel
+bl2,2020,79,44,34,44.0,34.0,0.0,True,,Nürnberg
+bl2,2020,36,33,34,33.0,34.0,0.0,True,,Osnabrück
+bl2,2020,31,47,34,47.0,34.0,0.0,True,,Paderborn
+bl2,2020,181,38,34,38.0,34.0,0.0,True,,Regensburg
+bl2,2020,119,34,34,34.0,34.0,0.0,True,,Sandhausen
+bl2,2020,98,47,34,47.0,34.0,0.0,True,,St. Pauli
+bl2,2020,4437,25,34,25.0,34.0,0.0,True,,Würzburg
+bl2,2021,66,26,34,26.0,34.0,0.0,True,,Aue
+bl2,2021,134,63,34,63.0,34.0,0.0,True,,Bremen
+bl2,2021,118,60,34,60.0,34.0,0.0,True,,Darmstadt
+bl2,2021,177,32,34,32.0,34.0,0.0,True,,Dresden
+bl2,2021,185,44,34,44.0,34.0,0.0,True,,Düsseldorf
+bl2,2021,100,60,34,60.0,34.0,0.0,True,,HSV
+bl2,2021,55,42,34,42.0,34.0,0.0,True,,Hannover
+bl2,2021,199,52,34,52.0,34.0,0.0,True,,Heidenheim
+bl2,2021,171,21,34,21.0,34.0,0.0,True,,Ingolstadt
+bl2,2021,105,41,34,41.0,34.0,0.0,True,,Karlsruhe
+bl2,2021,104,45,34,45.0,34.0,0.0,True,,Kiel
+bl2,2021,79,51,34,51.0,34.0,0.0,True,,Nürnberg
+bl2,2021,31,51,34,51.0,34.0,0.0,True,,Paderborn
+bl2,2021,181,40,34,40.0,34.0,0.0,True,,Regensburg
+bl2,2021,102,41,34,41.0,34.0,0.0,True,,Rostock
+bl2,2021,9,65,34,65.0,34.0,0.0,True,,S04
+bl2,2021,119,41,34,41.0,34.0,0.0,True,,Sandhausen
+bl2,2021,98,57,34,57.0,34.0,0.0,True,,St. Pauli
+bl2,2022,83,34,34,34.0,34.0,0.0,True,,Bielefeld
+bl2,2022,74,36,34,36.0,34.0,0.0,True,,Braunschweig
+bl2,2022,118,67,34,67.0,34.0,0.0,True,,Darmstadt
+bl2,2022,185,58,34,58.0,34.0,0.0,True,,Düsseldorf
+bl2,2022,115,41,34,41.0,34.0,0.0,True,,Fürth
+bl2,2022,100,66,34,66.0,34.0,0.0,True,,HSV
+bl2,2022,55,44,34,44.0,34.0,0.0,True,,Hannover
+bl2,2022,199,67,34,67.0,34.0,0.0,True,,Heidenheim
+bl2,2022,76,45,34,45.0,34.0,0.0,True,,Kaiserslautern
+bl2,2022,105,46,34,46.0,34.0,0.0,True,,Karlsruhe
+bl2,2022,104,46,34,46.0,34.0,0.0,True,,Kiel
+bl2,2022,78,43,34,43.0,34.0,0.0,True,,Magdeburg
+bl2,2022,79,39,34,39.0,34.0,0.0,True,,Nürnberg
+bl2,2022,31,55,34,55.0,34.0,0.0,True,,Paderborn
+bl2,2022,181,31,34,31.0,34.0,0.0,True,,Regensburg
+bl2,2022,102,41,34,41.0,34.0,0.0,True,,Rostock
+bl2,2022,119,28,34,28.0,34.0,0.0,True,,Sandhausen
+bl2,2022,98,58,34,58.0,34.0,0.0,True,,St. Pauli
+bl2,2023,74,38,34,38.0,34.0,0.0,True,,Braunschweig
+bl2,2023,185,63,34,63.0,34.0,0.0,True,,Düsseldorf
+bl2,2023,198,43,34,43.0,34.0,0.0,True,,Elversberg
+bl2,2023,115,50,34,50.0,34.0,0.0,True,,Fürth
+bl2,2023,100,58,34,58.0,34.0,0.0,True,,HSV
+bl2,2023,55,52,34,52.0,34.0,0.0,True,,Hannover
+bl2,2023,54,48,34,48.0,34.0,0.0,True,,Hertha
+bl2,2023,76,39,34,39.0,34.0,0.0,True,,Kaiserslautern
+bl2,2023,105,55,34,55.0,34.0,0.0,True,,Karlsruhe
+bl2,2023,104,68,34,68.0,34.0,0.0,True,,Kiel
+bl2,2023,78,38,34,38.0,34.0,0.0,True,,Magdeburg
+bl2,2023,79,40,34,40.0,34.0,0.0,True,,Nürnberg
+bl2,2023,36,28,34,28.0,34.0,0.0,True,,Osnabrück
+bl2,2023,31,52,34,52.0,34.0,0.0,True,,Paderborn
+bl2,2023,102,31,34,31.0,34.0,0.0,True,,Rostock
+bl2,2023,9,43,34,43.0,34.0,0.0,True,,S04
+bl2,2023,98,69,34,69.0,34.0,0.0,True,,St. Pauli
+bl2,2023,174,32,34,32.0,34.0,0.0,True,,Wiesbaden
+bl2,2024,74,35,34,35.0,34.0,0.0,True,,Braunschweig
+bl2,2024,118,42,34,42.0,34.0,0.0,True,,Darmstadt
+bl2,2024,185,53,34,53.0,34.0,0.0,True,,Düsseldorf
+bl2,2024,198,58,34,58.0,34.0,0.0,True,,Elversberg
+bl2,2024,115,39,34,39.0,34.0,0.0,True,,Fürth
+bl2,2024,100,59,34,59.0,34.0,0.0,True,,HSV
+bl2,2024,55,51,34,51.0,34.0,0.0,True,,Hannover
+bl2,2024,54,44,34,44.0,34.0,0.0,True,,Hertha
+bl2,2024,76,53,34,53.0,34.0,0.0,True,,Kaiserslautern
+bl2,2024,105,52,34,52.0,34.0,0.0,True,,Karlsruhe
+bl2,2024,65,61,34,61.0,34.0,0.0,True,,Köln
+bl2,2024,78,53,34,53.0,34.0,0.0,True,,Magdeburg
+bl2,2024,188,36,34,36.0,34.0,0.0,True,,Münster
+bl2,2024,79,48,34,48.0,34.0,0.0,True,,Nürnberg
+bl2,2024,31,55,34,55.0,34.0,0.0,True,,Paderborn
+bl2,2024,181,25,34,25.0,34.0,0.0,True,,Regensburg
+bl2,2024,9,38,34,38.0,34.0,0.0,True,,S04
+bl2,2024,564,30,34,30.0,34.0,0.0,True,,SSV Ulm 1846
+bl2,2025,83,39,34,39.0,34.0,0.0,True,,Bielefeld
+bl2,2025,129,44,34,44.0,34.0,0.0,True,,Bochum
+bl2,2025,74,37,34,37.0,34.0,0.0,True,,Braunschweig
+bl2,2025,118,52,34,52.0,34.0,0.0,True,,Darmstadt
+bl2,2025,177,41,34,41.0,34.0,0.0,True,,Dresden
+bl2,2025,185,37,34,37.0,34.0,0.0,True,,Düsseldorf
+bl2,2025,198,62,34,62.0,34.0,0.0,True,,Elversberg
+bl2,2025,115,37,34,37.0,34.0,0.0,True,,Fürth
+bl2,2025,55,60,34,60.0,34.0,0.0,True,,Hannover
+bl2,2025,54,51,34,51.0,34.0,0.0,True,,Hertha
+bl2,2025,76,52,34,52.0,34.0,0.0,True,,Kaiserslautern
+bl2,2025,105,44,34,44.0,34.0,0.0,True,,Karlsruhe
+bl2,2025,104,41,34,41.0,34.0,0.0,True,,Kiel
+bl2,2025,78,39,34,39.0,34.0,0.0,True,,Magdeburg
+bl2,2025,188,30,34,30.0,34.0,0.0,True,,Münster
+bl2,2025,79,46,34,46.0,34.0,0.0,True,,Nürnberg
+bl2,2025,31,62,34,62.0,34.0,0.0,True,,Paderborn
+bl2,2025,9,70,34,70.0,34.0,0.0,True,,S04

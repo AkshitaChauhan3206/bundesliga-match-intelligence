@@ -1,0 +1,15 @@
+{
+  "finished_matches": 5814,
+  "goal_rows_raw": 17076,
+  "goal_rows_clean": 17031,
+  "placeholder_rows_removed": 45,
+  "pct_matches_goal_mismatch_raw": 3.11,
+  "pct_matches_goal_mismatch_clean": 2.44,
+  "pct_matches_missing_goal_rows": 2.25,
+  "pct_matches_extra_goal_rows": 0.19,
+  "pct_missing_halftime": 0.0,
+  "pct_missing_attendance": 81.94,
+  "pct_missing_venue": 74.8,
+  "negative_scores": 0,
+  "same_team_matches": 0
+}
