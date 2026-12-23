@@ -1,0 +1,11 @@
+{
+  "k": 15.0,
+  "home_bonus": 60.0,
+  "draw_width": 0.5800000000000001,
+  "log_g_home": 0.34532541961066765,
+  "log_g_away": 0.3222727837837047,
+  "goal_slope": 0.7951431607962576,
+  "train_last_season": 2018,
+  "test_first_season": 2019,
+  "n_sims": 10000
+}
